@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<rect width="500" height="500" fill="#fff0f0"/>
+<rect x="60" y="150" width="380" height="190" fill="white" stroke="rgb(255,0,0)" stroke-width="4"/>
+<rect x="60" y="150" width="380" height="40" fill="rgb(255,0,0)" opacity="0.15"/>
+<rect x="80" y="210" width="50" height="110" fill="none" stroke="rgb(255,0,0)" stroke-width="3"/><rect x="150" y="210" width="50" height="110" fill="none" stroke="rgb(255,0,0)" stroke-width="3"/><rect x="220" y="210" width="50" height="110" fill="none" stroke="rgb(255,0,0)" stroke-width="3"/><rect x="290" y="210" width="50" height="110" fill="none" stroke="rgb(255,0,0)" stroke-width="3"/><rect x="360" y="210" width="50" height="110" fill="none" stroke="rgb(255,0,0)" stroke-width="3"/>
+<text x="250" y="178" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="rgb(255,0,0)">FAD</text>
+<path d="M20 370 Q80 355 140 370 T260 370 T380 370 T480 370" fill="none" stroke="rgb(255,0,0)" stroke-width="3" opacity="0.5"/>
+<line x1="20" y1="340" x2="480" y2="340" stroke="rgb(255,0,0)" stroke-width="4"/>
+<text x="24" y="444" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="rgb(255,0,0)">FAD · UNAM</text>
+<text x="24" y="476" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#555">Plantel Xochimilco, CDMX</text>
+</svg>

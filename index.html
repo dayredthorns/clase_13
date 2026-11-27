@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Intercambio a la UNAM: lo que conviene saber antes de postular desde Diseño FAU</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+        <link rel="stylesheet" href="style.css" />
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7"></script>
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Intercambio</h1>
+                <h2>un viaje no tan largo</h2>
+                <h3>desde la Universidad de Chile a la UNAM</h3>
+                <h4>Por <a href="https://github.com/dayredthorns" target="_blank" rel="noopener">Pilar Rojas</a></h4>
+                <h5>27 de noviembre, 2026</h5>
+            </header>
+
+            <p>
+                Las y los estudiantes de Diseño de la Universidad de Chile contamos con opciones de intercambio a
+                instituciones tan relevantes como el
+                <a href="https://www.polimi.it/" target="_blank" rel="noopener">Politécnico de Milán</a>, la
+                <a href="https://www.uba.ar/" target="_blank" rel="noopener"><abbr title="Universidad de Buenos Aires">UBA</abbr></a>, la
+                <a href="https://www5.usp.br/" target="_blank" rel="noopener">Universidad de São Paulo</a>, la
+                <a href="https://www.unam.mx/" target="_blank" rel="noopener"><abbr title="Universidad Nacional Autónoma de México">UNAM</abbr></a> y el
+                <a href="https://tec.mx/" target="_blank" rel="noopener">Tecnológico de Monterrey</a>.
+            </p>
+            <p>
+                Tales instituciones y la nuestra <em>demuestran</em> su relevancia <em>apareciendo</em> en las métricas
+                del
+                <a href="https://www.topuniversities.com/" target="_blank" rel="noopener">Ranking <abbr title="Quacquarelli Symonds">QS</abbr></a>, un
+                sistema londinense que opera en dos vertientes:
+                <em><abbr title="Quacquarelli Symonds">QS</abbr> World University Rankings</em>, centrada en el
+                desempeño institucional general, y
+                <em><abbr title="Quacquarelli Symonds">QS</abbr> World University Rankings by Subject</em>, que en
+                nuestro caso corresponde a <em>Art and Design</em>. En el panorama de educación superior actual,
+                <em>contar</em> con <em>presencia</em> en ambas vertientes <em>cuenta</em> como ventaja
+                <em>evidente</em> sobre aquellos programas <em>invisibles</em> a las métricas de
+                <abbr title="Quacquarelli Symonds">QS</abbr>.
+            </p>
+            <p>
+                A continuación se <em>muestra</em> lo que deberías saber si tu intención es irte de intercambio a la
+                <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr>, en Ciudad de México.
+            </p>
+
+            <!-- Fotos en la carpeta img/. Si no son propias, agregar al pie: "Ilustraciones propias en SVG" -->
+            <figure class="cuadradas">
+                <div>
+                    <img src="img/fau.jpg" onerror="this.onerror=null;this.src='img/fau.svg'" alt="Facultad de Arquitectura y Urbanismo de la Universidad de Chile, en Santiago" />
+                    <figcaption>Origen: <abbr title="Facultad de Arquitectura y Urbanismo">FAU</abbr>, Universidad de Chile.</figcaption>
+                </div>
+                <div>
+                    <img src="img/fad-xochimilco.jpg" onerror="this.onerror=null;this.src='img/fad-xochimilco.svg'" alt="Facultad de Artes y Diseño de la UNAM, plantel Xochimilco" />
+                    <figcaption>Destino: <abbr title="Facultad de Artes y Diseño">FAD</abbr>, UNAM, plantel Xochimilco.</figcaption>
+                </div>
+            </figure>
+
+            <h3>Diferencia entre universidades de origen y destino</h3>
+            <p>
+                En su versión publicada el 18 de junio de 2026, son <span data-dato="universidades.total"></span>
+                las instituciones que <em>cuentan</em> en el Ranking <abbr title="Quacquarelli Symonds">QS</abbr> para
+                Universidades.
+            </p>
+            <p>
+                Según tal ranking, un intercambio desde la Universidad de Chile a la
+                <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr> implica moverse entre los lugares
+                <span data-dato="universidades.origen"></span> y <span data-dato="universidades.destino"></span> del
+                mundo: apenas 40 puestos que, en una grilla de más de 1.500, parecen casi una mudanza entre vecinas.
+            </p>
+
+            <div id="universidades" class="ranking" role="img" aria-label="Grilla con las 1.504 instituciones del ranking; se destacan la Universidad de Chile en el puesto 185 y la UNAM en el 145"></div>
+            <p>La diferencia de posiciones se explica cuando se consideran las siguientes dimensiones:</p>
+
+            <div class="grafico"><canvas id="comparaUniversidades" aria-label="Gráfico de radar que compara nueve indicadores QS 2027 de la Universidad de Chile y la UNAM" role="img"></canvas></div>
+            <p>
+                Cada eje es un puntaje de 0 a 100. La <abbr>UNAM</abbr> aventaja a la Universidad de Chile en
+                reputación académica (99,3 frente a 92), en reputación entre empleadores (91,8 frente a 85,1), en red
+                internacional de investigación (95,2 frente a 76,8) y, sobre todo, en docentes por estudiante, donde
+                casi cuadruplica nuestro puntaje (38,1 frente a 9,9). Cabe destacar, no obstante, que la Universidad
+                de Chile se impone en citas por docente (16 frente a 4,2) y en estudiantes internacionales (8,2 frente
+                a 3,1), mientras que en empleabilidad y docentes internacionales ambas resultan prácticamente
+                equivalentes.
+            </p>
+
+            <h3>Diferencia entre escuelas de origen y destino</h3>
+            <p>
+                En su versión publicada el 25 de marzo de 2026, son <span data-dato="escuelas.total"></span> las
+                instituciones consideradas en el Ranking <abbr title="Quacquarelli Symonds">QS</abbr> para el área de
+                Arte y Diseño. Según este ranking, un intercambio desde Diseño de la Universidad de Chile a la
+                <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr> implica moverse entre el lugar
+                <span data-dato="escuelas.origen"></span> (dentro del tramo 151-200, que QS no desglosa) y el lugar
+                <span data-dato="escuelas.destino"></span> del mundo.
+            </p>
+
+            <div id="escuelas" class="ranking" role="img" aria-label="Grilla con las 303 instituciones del ranking de Arte y Diseño; se destacan la Universidad de Chile en el lugar 155 y la UNAM en el 54"></div>
+            <p>La diferencia de posiciones se explica cuando se consideran las siguientes dimensiones:</p>
+
+            <div class="grafico"><canvas id="comparaEscuelas" aria-label="Gráfico de barras que compara la reputación académica y entre empleadores de ambas escuelas" role="img"></canvas></div>
+            <p>
+                En Arte y Diseño, QS solo publica dos dimensiones, ambas obtenidas de encuestas: la reputación
+                académica y la reputación entre empleadores. La brecha se concentraría en la primera (63,9 frente a
+                52,5); en la segunda, la distancia es mínima (81,6 frente a 78,5). Dicho de otro modo, quienes
+                contratan valoran a ambas escuelas casi por igual, y es la mirada de la academia la que separa a la
+                <abbr>UNAM</abbr> del tramo en que figura la Universidad de Chile.
+            </p>
+
+            <h2 class="destino">La escuela de diseño en la <abbr title="Universidad Nacional Autónoma de México">UNAM</abbr></h2>
+
+            <p>
+                En la <abbr>UNAM</abbr>, el diseño se estudia en la
+                <a href="https://fad.unam.mx/" target="_blank" rel="noopener">Facultad de Artes y Diseño</a>
+                (<abbr title="Facultad de Artes y Diseño">FAD</abbr>), heredera de la Academia de San Carlos, fundada
+                en el siglo <span class="versalita">xviii</span>. La licenciatura más afín a la nuestra es
+                <em>Diseño y Comunicación Visual</em>, que se imparte en el plantel Xochimilco, al sur de la ciudad y
+                lejos de Ciudad Universitaria. El intercambio supone recorrer unos 6.600 kilómetros, aunque sin
+                cambiar de idioma.
+            </p>
+
+            <div id="map" role="img" aria-label="Mapa con la FAU en Santiago y la FAD de la UNAM en Ciudad de México"></div>
+
+            <!-- Fotos en la carpeta img/. Si no son propias, agregar al pie: "Ilustraciones propias en SVG" -->
+            <figure class="verticales">
+                <div>
+                    <img src="img/fad-interior.jpg" onerror="this.onerror=null;this.src='img/fad-interior.svg'" alt="Plantel Xochimilco de la Facultad de Artes y Diseño" />
+                    <figcaption>Plantel Xochimilco, sede de las licenciaturas.</figcaption>
+                </div>
+                <div>
+                    <img src="img/san-carlos.jpg" onerror="this.onerror=null;this.src='img/san-carlos.svg'" alt="Patio de la Antigua Academia de San Carlos, en el Centro Histórico" />
+                    <figcaption>Antigua Academia de San Carlos, Centro Histórico.</figcaption>
+                </div>
+            </figure>
+
+            <p>
+                Cabe destacar que la <abbr>FAD</abbr> es una escuela masiva: atendió a más de 3.400 estudiantes en el
+                semestre 2025-1. Antes de elegirla como primera prioridad, conviene tener en cuenta lo siguiente:
+            </p>
+
+            <ul>
+                <li><em>Idioma:</em> las clases son en español, por lo que no se exige un certificado de otra lengua.</li>
+                <li><em>Sede:</em> Diseño y Comunicación Visual se cursa en Xochimilco, no en Ciudad Universitaria; conviene buscar alojamiento al sur de la ciudad.</li>
+                <li><em>Escala:</em> la <abbr>UNAM</abbr> obtiene 38,1 en docentes por estudiante, casi cuatro veces el puntaje de la Universidad de Chile.</li>
+                <li><em>Costos:</em> pasajes, visa, seguro médico, alojamiento y manutención corren por cuenta de cada estudiante.</li>
+                <li><em>Convalidación:</em> optativos de profundización, prácticas y proyecto de título no se convalidan; el resto exige equivalencia en nivel y horas.</li>
+            </ul>
+
+            <hr />
+
+            <h2 class="pasaporte">Cómo postular a un intercambio</h2>
+
+            <p>
+                Como estudiante de Diseño de la Universidad de Chile, puedes optar por 2 vías para realizar un
+                intercambio internacional presencial:
+            </p>
+
+            <ol>
+                <li>
+                    <a
+                        href="https://uchile.cl/presentacion/relaciones-internacionales/programa-de-movilidad-estudiantil---pme/estudios-parciales-en-el-extranjero/intercambio-internacional-presencial"
+                        target="_blank"
+                        rel="noopener"
+                        >Nivel Central (PME)</a
+                    >: Gestionado de forma central por el Programa de Movilidad Estudiantil de la Dirección de
+                    Relaciones Internacionales para toda la universidad.
+                </li>
+                <li>
+                    <a href="https://fau.uchile.cl/dari" target="_blank" rel="noopener">Nivel FAU</a>: Gestionado de
+                    manera independiente por la oficina de relaciones internacionales de cada unidad académica mediante
+                    convenios específicos.
+                </li>
+            </ol>
+
+            <p>
+                La opción a nivel de FAU puede resultar más conveniente debido a la especificidad de sus convenios, con
+                un enfoque de carácter directamente disciplinar, ajustándose mejor a las asignaturas, áreas de estudio y
+                requerimientos de Diseño. El proceso, que se inicia cerca de un año antes de viajar, es el siguiente:
+            </p>
+
+            <svg class="infografia" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1180" role="img" aria-labelledby="info-titulo info-desc">
+                <title id="info-titulo">El proceso de intercambio Nivel FAU, en siete etapas</title>
+                <desc id="info-desc">Infografía vertical: preparar requisitos, postular, selección, adjudicación, admisión en la UNAM, cursar el semestre y volver a convalidar. Usa como ejemplo la convocatoria para el segundo semestre de 2027.</desc>
+
+                <rect width="700" height="1180" fill="white" />
+
+                <!-- Encabezado -->
+                <text x="40" y="58" class="i-titulo">De la FAU a la UNAM, paso a paso</text>
+                <text x="40" y="86" class="i-sub">Ejemplo: convocatoria FAU para el segundo semestre de 2027</text>
+
+                <!-- Línea de tiempo -->
+                <line x1="90" y1="130" x2="90" y2="1080" class="i-linea" />
+
+                <!-- 1 -->
+                <g transform="translate(0 130)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo" />
+                    <text x="90" y="27" class="i-num">1</text>
+                    <text x="135" y="14" class="i-cuando">Hasta septiembre del año anterior</text>
+                    <text x="135" y="38" class="i-etapa">Cumplir los requisitos</text>
+                    <text x="135" y="64" class="i-texto">Cursar al menos el 3.er semestre · promedio histórico de 4,5 o más</text>
+                    <text x="135" y="86" class="i-texto">Al menos 6 créditos convalidables · arancel al día</text>
+                    <text x="135" y="108" class="i-texto">Bachiller (120 SCT) aprobado antes de viajar</text>
+                </g>
+
+                <!-- 2 -->
+                <g transform="translate(0 270)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo" />
+                    <text x="90" y="27" class="i-num">2</text>
+                    <text x="135" y="14" class="i-cuando">22 sep. – 31 oct. 2026</text>
+                    <text x="135" y="38" class="i-etapa">Postular por formulario</text>
+                    <text x="135" y="64" class="i-texto">Carta de motivación (unas 500 palabras, una plana)</text>
+                    <text x="135" y="86" class="i-texto">Pasaporte o comprobante de cita en el Registro Civil</text>
+                    <text x="135" y="108" class="i-texto">Tres destinos por prioridad · seis asignaturas tentativas</text>
+                    <text x="135" y="130" class="i-texto i-destaca">UNAM: no requiere certificado de idioma</text>
+                </g>
+
+                <!-- 3 -->
+                <g transform="translate(0 432)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo" />
+                    <text x="90" y="27" class="i-num">3</text>
+                    <text x="135" y="14" class="i-cuando">Tras el cierre</text>
+                    <text x="135" y="38" class="i-etapa">Selección</text>
+                    <text x="135" y="64" class="i-texto">Ranking por rendimiento académico para repartir cupos</text>
+                    <text x="135" y="86" class="i-texto">El destino asignado llega por correo</text>
+                </g>
+
+                <!-- 4 -->
+                <g transform="translate(0 550)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo" />
+                    <text x="90" y="27" class="i-num">4</text>
+                    <text x="135" y="14" class="i-cuando">7 días corridos</text>
+                    <text x="135" y="38" class="i-etapa">Adjudicación</text>
+                    <text x="135" y="64" class="i-texto">Aceptar o rechazar el cupo con un documento firmado</text>
+                </g>
+
+                <!-- 5 -->
+                <g transform="translate(0 646)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo" />
+                    <text x="90" y="27" class="i-num">5</text>
+                    <text x="135" y="14" class="i-cuando">Meses siguientes</text>
+                    <text x="135" y="38" class="i-etapa">Admisión en la UNAM</text>
+                    <text x="135" y="64" class="i-texto">Contrato de estudios provisorio con equivalencias</text>
+                    <text x="135" y="86" class="i-texto">Certificado de salud · proceso propio de la UNAM</text>
+                    <text x="135" y="108" class="i-texto i-destaca">Recién con la carta de aceptación es oficial</text>
+                </g>
+
+                <!-- 6 -->
+                <g transform="translate(0 786)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo i-nodo-destino" />
+                    <text x="90" y="27" class="i-num">6</text>
+                    <text x="135" y="14" class="i-cuando">Segundo semestre 2027</text>
+                    <text x="135" y="38" class="i-etapa">Viajar y cursar en Xochimilco</text>
+                    <text x="135" y="64" class="i-texto">Inscribir cursos según los procedimientos de la UNAM</text>
+                    <text x="135" y="86" class="i-texto">Visa, seguro, pasajes, alojamiento y manutención:</text>
+                    <text x="135" y="108" class="i-texto">por cuenta propia</text>
+                </g>
+
+                <!-- 7 -->
+                <g transform="translate(0 926)">
+                    <circle cx="90" cy="20" r="22" class="i-nodo i-nodo-origen" />
+                    <text x="90" y="27" class="i-num">7</text>
+                    <text x="135" y="14" class="i-cuando">Al regresar</text>
+                    <text x="135" y="38" class="i-etapa">Convalidar en la FAU</text>
+                    <text x="135" y="64" class="i-texto">Contrato de estudios definitivo, autorizado por jefatura de carrera</text>
+                    <text x="135" y="86" class="i-texto">Equivalencia en nivel y en horas (1 SCT = 27 horas)</text>
+                    <text x="135" y="108" class="i-texto">No se convalidan optativos, prácticas ni proyecto de título</text>
+                </g>
+
+                <!-- Pie -->
+                <line x1="40" y1="1110" x2="660" y2="1110" class="i-pie-linea" />
+                <text x="40" y="1140" class="i-fuente">Fuente: Convocatoria Movilidad Estudiantil Internacional Pregrado FAU 2.2027 (DARI).</text>
+                <text x="40" y="1160" class="i-fuente">Consultas: movilidad@uchilefau.cl</text>
+            </svg>
+        </div>
+
+        <footer>
+            <div class="container">
+                <dl>
+                    <dt>¡Gracias por tu scroll!</dt>
+                    <dd>
+                        <em>Datos:</em>
+                        <a href="https://www.topuniversities.com/university-subject-rankings/art-design" target="_blank" rel="noopener">QS World University Rankings for Art and Design</a>
+                        y
+                        <a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener">QS World University Rankings</a>
+                        consultados en noviembre de 2026. Proceso de postulación según la
+                        <a href="https://fau.uchile.cl/dari/convocatorias/convocatoria-movilidad-internacional-pregrado-fau-12027" target="_blank" rel="noopener">convocatoria FAU 2.2027</a>.
+                    </dd>
+                    <dd>
+                        <em>Referente:</em> Estructura basada en los reportajes publicados por
+                        <a href="https://www.reuters.com/graphics/" target="_blank" rel="noopener">Reuters Graphics</a>,
+                        lo que implica adoptar un estándar global de validación visual y periodística aportado por una
+                        agencia internacional de noticias.
+                    </dd>
+                    <dd>
+                        <em>Contexto:</em> Proyecto desarrollado como ejercicio final para la asignatura
+                        <a href="https://github.com/profesorfaco/troncal" target="_blank" rel="noopener">Diseño y Visualización de Información</a>,
+                        a cargo del Profesor Felipe Cortez.
+                    </dd>
+                    <dd>
+                        <em>Uso de IA:</em> En este trabajo de Diseño y Visualización de Información se utilizó
+                        Claude (Anthropic) como herramienta de inteligencia artificial generativa. Fue empleada en la
+                        extracción de datos desde las planillas QS, la redacción preliminar de los textos, la
+                        programación de los gráficos y del mapa, y el primer boceto de la infografía. Todo el contenido
+                        fue revisado y validado por <a href="https://github.com/dayredthorns" rel="me">Pilar Rojas</a>,
+                        quien asume plena responsabilidad sobre el trabajo presentado.
+                    </dd>
+                    <dd>
+                        <em>Recomendación:</em> Revisa otros destinos de intercambio, tales como:
+                        <a href="https://bastich03.github.io/Clase_15/" target="_blank" rel="noopener">Politecnico di Milano</a>,
+                        <a href="https://carolmabel.github.io/evaluacion-final/" target="_blank" rel="noopener">Universidade de São Paulo</a>,
+                        <a href="https://agentumin.github.io/examen/" target="_blank" rel="noopener">Universidad de Buenos Aires</a> o
+                        <a href="https://tec.mx/" target="_blank" rel="noopener">Tecnológico de Monterrey</a>.
+                    </dd>
+                </dl>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 600">
+<rect width="300" height="600" fill="#fff0f0"/>
+<path d="M20 120 L150 60 L280 120 Z" fill="rgb(255,0,0)" opacity="0.15" stroke="rgb(255,0,0)" stroke-width="4"/>
+<path d="M30 330 V200 A40 40 0 0 1 110 200 V330" fill="none" stroke="rgb(255,0,0)" stroke-width="4"/><path d="M110 330 V200 A40 40 0 0 1 190 200 V330" fill="none" stroke="rgb(255,0,0)" stroke-width="4"/><path d="M190 330 V200 A40 40 0 0 1 270 200 V330" fill="none" stroke="rgb(255,0,0)" stroke-width="4"/>
+<line x1="20" y1="330" x2="280" y2="330" stroke="rgb(255,0,0)" stroke-width="4"/>
+<circle cx="150" cy="380" r="14" fill="rgb(255,0,0)" opacity="0.6"/><rect x="138" y="394" width="24" height="60" fill="rgb(255,0,0)" opacity="0.6"/><rect x="120" y="454" width="60" height="14" fill="rgb(255,0,0)" opacity="0.8"/>
+<text x="24" y="544" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="rgb(255,0,0)">San Carlos</text>
+<text x="24" y="576" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#555">Centro Histórico, CDMX</text>
+</svg>
