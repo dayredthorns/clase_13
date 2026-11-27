@@ -489,3 +489,10 @@ footer dd em {
 footer a {
     color: white;
 }
+
+/* Título de portada en el tono de los marcos */
+header h1,
+header h2,
+header h3 {
+    color: var(--color-marco);
+}
