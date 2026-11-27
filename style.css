@@ -496,3 +496,13 @@ header h2,
 header h3 {
     color: var(--color-marco);
 }
+
+/* La portada no usa el estilo de títulos de sala */
+header h3 {
+    margin-top: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    text-transform: none;
+    letter-spacing: normal;
+    font-size: calc(1.1rem + 1.15vw);
+}
